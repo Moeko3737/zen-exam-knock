@@ -365,7 +365,7 @@ const LENGTH_BIAS_LIMIT = 0.4;
  * ほかの科目を直したら、ここに追加する。
  */
 const LENGTH_CHECKED_SUBJECTS =
-  new Set(["pm", "media", "mediact"]);
+  new Set(["pm", "media", "mediact", "pmct"]);
 
 test(
   "正解の選択肢の長さが偏っていない",

@@ -51,6 +51,13 @@ const SUBJECTS = {
     lessonCount: 15,
     idPattern: /^mediact(\d{2})-\d{3}$/,
   },
+
+  pmct: {
+    name: "プロジェクトマネジメント概論（確認テスト型）",
+    dataDir: "pmct",
+    lessonCount: 15,
+    idPattern: /^pmct(\d{2})-\d{3}$/,
+  },
 };
 
 
