@@ -48,7 +48,7 @@ const SUBJECTS = {
   mediact: {
     name: "メディア論（確認テスト型）",
     dataDir: "mediact",
-    lessonCount: 5,
+    lessonCount: 15,
     idPattern: /^mediact(\d{2})-\d{3}$/,
   },
 };
